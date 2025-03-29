@@ -1,4 +1,4 @@
 
 ## How to
 
-* [Create a scene with AudioComponent](Docs/HowTo/CreateSceneWithAudio)
+* [Create a scene with AudioComponent](Docs_HowTo_CreateSceneWithAudio)
