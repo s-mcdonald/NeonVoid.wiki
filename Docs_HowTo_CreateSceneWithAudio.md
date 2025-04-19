@@ -4,8 +4,8 @@
   Scene* scene = new Scene(gameEngine.GetPlatform());
   game->AddScene(scene);
 
-  AudioComponent* audio = new AudioComponent("./soundtrack.mp3");
-  scene->AddComponent("rainy-day", audio);
+  AudioComponent* audio = new AudioComponent("./assets/audio/background.mp3");
+  scene->AddComponent("backgroundSound", audio);
 ```
 
 ### Create a Scene using Yaml
