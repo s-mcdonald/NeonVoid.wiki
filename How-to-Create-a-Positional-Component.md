@@ -5,7 +5,7 @@
   scene->AddComponent("playerPosition", pos);
 ```
 
-### Create a Scene using Yaml
+### Create a Position component using Yaml
 
 ```yaml
 scene:
