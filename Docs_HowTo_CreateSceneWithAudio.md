@@ -1,3 +1,4 @@
+### Create a Scene using C++
 
 ```cpp
   Scene* scene = new Scene(gameEngine.GetPlatform());
@@ -7,7 +8,8 @@
   scene->AddComponent("rainy-day", audio);
 ```
 
-Yaml Example
+### Create a Scene using Yaml
+
 ```yaml
 scene:
   type: Gameplay
