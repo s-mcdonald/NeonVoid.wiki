@@ -16,11 +16,11 @@ scene:
 
   components:
     -
-      name: backgroundSound
-      type: audio
+      name: backgroundSound                   # required: Any valid label/name
+      type: audio                             # required: This must be labeled "audio"
       data:
-        path: "./assets/audio/background.mp3"
-        loop: true
+        path: "./assets/audio/background.mp3" # required: Path to audio
+        loop: true                            # optional: default to `true`
 
 
 ```
