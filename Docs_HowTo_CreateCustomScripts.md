@@ -5,8 +5,9 @@
 Note: you can name your functions anything you like, but you must have the same return type.
 ```cpp
    std::function<void(Scene* scene)> SceneInitializationScript();
-   std::function<void(Scene* scene)> SceneUpdateScriptr();
+   std::function<void(Scene* scene)> SceneUpdateScript();
    std::function<void(Entity* e, Scene* scene)> EntityUpdateScript();
+   std::function<void(Entity* e, Scene* scene)> TimerCallbackScript();
 ```
 
 Example Implementation
