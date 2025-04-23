@@ -50,7 +50,10 @@ scene:
 And in your Game code register the functions
 
 ```cpp
-GetScriptRegistry.RegisterSceneInitScript("Scene::OnInit", SceneScript::GetLevelOneInitScript());
-GetScriptRegistry.RegisterSceneUpdateScript("Scene::OnUpdate", SceneScript::GetLevelOneUpdateScript());
+
+GetScriptRegistry().RegisterScript("Scene::OnInit", ScriptType::SceneInit, GetLevelOneInitScript());
+GetScriptRegistry().RegisterScript("Scene::OnUpdate", ScriptType::SceneUpdate, GetLevelOneUpdateScript());
+GetScriptRegistry().RegisterScript("Scene::Timer", ScriptType::SceneUpdate,  GetSceneTimerScript());
+GetScriptRegistry().RegisterScript("Entity::OnUpdate", ScriptType::EntityUpdate, GetCherryUpdateScript());
 
 ```
