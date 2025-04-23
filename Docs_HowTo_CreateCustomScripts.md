@@ -49,7 +49,7 @@ scene:
 And in your Game code register the functions
 
 ```cpp
-FunctionRegistry::Get().RegisterSceneInitScript("Scene::OnInit", SceneScript::GetLevelOneInitScript());
-FunctionRegistry::Get().RegisterSceneUpdateScript("Scene::OnUpdate", SceneScript::GetLevelOneUpdateScript());
+GetScriptRegistry.RegisterSceneInitScript("Scene::OnInit", SceneScript::GetLevelOneInitScript());
+GetScriptRegistry.RegisterSceneUpdateScript("Scene::OnUpdate", SceneScript::GetLevelOneUpdateScript());
 
 ```
