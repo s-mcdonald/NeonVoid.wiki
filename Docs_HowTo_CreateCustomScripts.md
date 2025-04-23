@@ -22,3 +22,34 @@ Example Implementation
         }
      }
 ```
+
+Yaml configuration
+
+```yaml
+
+scene:
+
+  ...
+
+  scripts:
+    -
+      name: sceneOnInit
+      type: script
+      data:
+        bind: "Scene::OnInit"
+
+    -
+      name: sceneOnUpdate
+      type: script
+      data:
+        bind: "Scene::OnUpdate"
+
+```
+
+And in your Game code register the functions
+
+```cpp
+            FunctionRegistry::Get().RegisterSceneInitScript("Scene::OnInit", SceneScript::GetLevelOneInitScript());
+            FunctionRegistry::Get().RegisterSceneUpdateScript("Scene::OnUpdate", SceneScript::GetLevelOneUpdateScript());
+            FunctionRegistry::Get().RegisterEntityUpdateScript("Entity::Cherry::OnUpdate", EntityScript::GetCherryUpdateScript());
+```
