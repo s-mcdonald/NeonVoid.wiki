@@ -1,5 +1,11 @@
 ### Create a Timer component using Yaml
 
+Simply define a user defined script as `void TimeCallback(void)` and register the script with the application
+
+```cpp
+GetScriptRegistry().RegisterSceneInitScript("Scene::SceneTimer", SceneScript::GetSceneTimerScript());
+```
+
 ```yaml
 scene:
   type: Gameplay
@@ -9,9 +15,6 @@ scene:
       name: sceneCompTimer
       type: timer
       data:
-        delay: 0.0
-        repeat: false
-        script: "Script::SceneTimer"
-
+        bind: "Scene::SceneTimer"
 
 ```
